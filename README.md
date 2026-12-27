@@ -2,6 +2,12 @@
 
 Offline workout tracker. React + Vite, packaged for Android and iPhone with Capacitor. No server, no accounts, no internet.
 
+<p align="center">
+  <a href="assets/demo.mp4"><img src="assets/demo.gif" width="480" alt="PeakLift demo: plan a workout by muscle group, log sets against your last session, see the muscles you trained in 2D and 3D, and follow your strength over time"></a>
+  <br>
+  <a href="assets/demo.mp4">Watch in full quality (MP4, 30 seconds)</a>
+</p>
+
 ## Run on a PC
 
 Needs Node.js 24 LTS.
@@ -58,3 +64,4 @@ On Windows `cap sync ios` ends with a symlink error, `npx cap copy ios` works.
 | `src/lib/api.js` | connects the pages to the local data |
 | `src/lib/native.js` | back button and share sheet |
 | `src/pages`, `src/components` | screens |
+| `demo-video/` | the video above, made with Remotion: `npm install`, then `npm run render` in that folder writes `assets/demo.mp4` and `assets/demo.gif` |

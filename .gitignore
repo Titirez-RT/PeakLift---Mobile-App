@@ -4,3 +4,4 @@ dist/
 *.keystore
 keystore.properties
 *.apk
+demo-video/node_modules
