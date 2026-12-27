@@ -1,0 +1,12 @@
+{
+  "appId": "com.peaklift.mobile",
+  "appName": "PeakLift",
+  "webDir": "dist",
+  "backgroundColor": "#0b0e14",
+  "plugins": {
+    "SystemBars": {
+      "style": "DARK",
+      "insetsHandling": "css"
+    }
+  }
+}

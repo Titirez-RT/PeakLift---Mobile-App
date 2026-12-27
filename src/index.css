@@ -1,0 +1,93 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --color-bg: #0b0e14;
+  --color-card: #151922;
+  --color-raised: #1c212c;
+  --color-line: rgba(255, 255, 255, 0.07);
+  --color-muted: #94a3b8;
+  --color-ink: #e2e8f0;
+  --color-accent: #00e5ff;
+  --color-accent-ink: #0b0e14;
+  --color-danger: #f87171;
+  --color-warn: #fbbf24;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  input,
+  select,
+  textarea {
+    color-scheme: dark;
+  }
+}
+
+@utility num {
+  font-variant-numeric: tabular-nums;
+}
+
+@utility card {
+  background: var(--color-card);
+  border-radius: 16px;
+}
+
+@utility glow {
+  box-shadow: 0 0 24px -6px color-mix(in srgb, var(--color-accent) 45%, transparent);
+}
+
+/* space for the status bar and the gesture bar on the phone */
+:root {
+  --safe-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --safe-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+}
+
+/* an iphone zooms into the page when a field has smaller text */
+@supports (-webkit-touch-callout: none) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+body {
+  overscroll-behavior: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:root {
+  --body-skin: #2e3138;
+  --body-muscle: #3e424c;
+  --body-line: #6e7587;
+}
+
+.color-slider {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 14px;
+  border-radius: 999px;
+  touch-action: pan-y;
+}
+
+.color-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 3px solid #0b0e14;
+  background: #ffffff;
+}
+
+/* the opened list of a select is drawn by the system and needs a solid color */
+option {
+  background: var(--color-raised);
+}
